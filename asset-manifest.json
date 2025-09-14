@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-cards/static/css/main.d364a550.css",
+    "main.js": "/react-cards/static/js/main.7f4e3fe1.js",
+    "index.html": "/react-cards/index.html",
+    "main.d364a550.css.map": "/react-cards/static/css/main.d364a550.css.map",
+    "main.7f4e3fe1.js.map": "/react-cards/static/js/main.7f4e3fe1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d364a550.css",
+    "static/js/main.7f4e3fe1.js"
+  ]
+}
